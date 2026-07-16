@@ -42,22 +42,6 @@ export const UPCOMING_SUBSCRIPTIONS: UpcomingSubscription[] = [
         currency: "USD",
         daysLeft: 6,
     },
-    {
-        id: "tudo",
-        icon: icons.figma,
-        name: "Tudo",
-        price: 13.0,
-        currency: "USD",
-        daysLeft: 0,
-    },
-    {
-        id: "twitter",
-        icon: icons.figma,
-        name: "Twitter",
-        price: 13.0,
-        currency: "USD",
-        daysLeft: 0,
-    },
 ];
 
 export const HOME_SUBSCRIPTIONS: Subscription[] = [
